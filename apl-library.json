@@ -1,0 +1,20 @@
+{
+  "name": "chytorch_rxnmap_synplan",
+  "package": "chytorch-rxnmap-synplan",
+  "version": "1.0.0",
+  "title": "مكتبة chytorch_rxnmap_synplan — مكتبة chytorch للغة APL للغة APL",
+  "description": "مكتبة chytorch للغة APL. كلمات عربية للغة APL تلف حزمة chytorch.",
+  "entry": "chytorch_rxnmap_synplan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chytorch-rxnmap-synplan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chytorch_rxnmap_synplan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chytorch_rxnmap_synplan"
+}
