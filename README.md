@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chytorch_rxnmap_synplan للغة APL
 
 مكتبة chytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chytorch`.
